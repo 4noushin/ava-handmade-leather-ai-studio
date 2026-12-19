@@ -1,0 +1,6 @@
+{
+  "name": "Ava Handmade Leather",
+  "description": "Hand-stitched full-grain leather bags, Goodyear-welted footwear, and bespoke leathercraft from our Toronto studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
